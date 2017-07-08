@@ -1,11 +1,12 @@
 Welcome to the dotfiles wiki!
 
+[WIP][TOBE]
+
 # Design
 
 ## Scope
 
 * RHEL7
-* CentOS7
 
 ## Prerequisite
 
