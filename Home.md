@@ -19,10 +19,10 @@ Welcome to the dotfiles wiki!
 * python2
 * python3
 * git
+* neovim
 
 ### Build Packages
 
-* neovim
 * stack
 
 ### Install Python Packages(Global)
